@@ -1,10 +1,10 @@
 cask "rhom" do
-  version "0.120.0"
-  sha256 "0311f26107b58f6c707b408d21fd653beb496be9ab2fc029a5fb30d76788cec2"
+  version "0.121.0"
+  sha256 "7c6ee75251e687b5189ead488de508f12e368749a2b2c055a18b15d64da7d838"
 
   token_file = File.expand_path("~/.config/xms/package-token")
   token = File.read(token_file).strip if File.exist?(token_file)
-  url "https://cdn.xms.ie/builds/1fe5fee900cd154b2aed2e0f46891a33fc27bb00/0311f26107b58f6c707b408d21fd653beb496be9ab2fc029a5fb30d76788cec2/Rhom-macos-aarch64.tar.gz",
+  url "https://cdn.xms.ie/builds/4d6e1b646eb060f0bf177a4dfe49fa5fc31a3ed0/7c6ee75251e687b5189ead488de508f12e368749a2b2c055a18b15d64da7d838/Rhom-macos-aarch64.tar.gz",
       header: "Authorization: Bearer #{token}"
   name "Rhom"
   homepage "https://storage.xms.ie/software"
