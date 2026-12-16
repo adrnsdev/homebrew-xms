@@ -1,10 +1,10 @@
 cask "screencap" do
-  version "0.14.0"
-  sha256 "99170ed5c4085b174a4dcb9bd5bf003b16e41d690a542fb6aff15d420a688e3c"
+  version "0.15.0"
+  sha256 "66ab07df374129ccd054c9ebec6d99972c594f7625425f28ea43d03b559c316a"
 
   # The commands on https://storage.xms.ie/software write the package token to this file.
   package_token = File.read(File.expand_path("~/.config/xms/package-token")).strip
-  url "https://cdn.xms.ie/screencap/builds/184aa3dafa01b2bb1ebdfe6b0ef7849d41df425c/99170ed5c4085b174a4dcb9bd5bf003b16e41d690a542fb6aff15d420a688e3c/Screencap-macos-aarch64.tar.gz",
+  url "https://cdn.xms.ie/screencap/builds/b4f27e5f67a7f37a505888a5c20f60e6b666ad0b/66ab07df374129ccd054c9ebec6d99972c594f7625425f28ea43d03b559c316a/Screencap-macos-aarch64.tar.gz",
       header: "Authorization: Bearer #{package_token}"
   name "Screencap"
   desc "Screenshot and screen recording tool"
